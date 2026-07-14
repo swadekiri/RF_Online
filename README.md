@@ -1,3 +1,5 @@
+Documentation only due file sensitivity.
+
 # RF Online Mobile
 
 Documentation of the RF Online Mobile development progress (Unity, dev build v0.1).
